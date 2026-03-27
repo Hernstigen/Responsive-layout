@@ -1,0 +1,94 @@
+@import url("https://fonts.googleapis.com/css2?family=Girassol&family=Racing+Sans+One&family=Yrsa:ital,wght@1,600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100dvh;
+  width: 100%;
+  margin-right: auto;
+  margin-left: auto;
+  display: flex;
+  flex-direction: column;
+  overflow-y: hidden;
+}
+
+h1 {
+  grid-column: span 3;
+  background: #c69782;
+  font-family: "Girassol", serif;
+  font-weight: 800;
+  font-style: normal;
+  font-size: 2.5rem;
+  color: #000;
+  position: static;
+  height: calc(3vh + 2.5rem);
+}
+
+container {
+  --position: absolute;
+  top: calc(8vh + 20px);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto;
+  grid-gap: 10px;
+  grid-auto-rows: min-max(200px, 1fr);
+  overflow-x: hidden;
+  overflow-y: scroll;
+  width: calc(100% - 1.6em);
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 1rem;
+}
+
+h2 {
+  font-family: "Girassol", serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 2rem;
+}
+
+div {
+  background: #54a5b1;
+}
+
+p {
+  font-family: "Girassol", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1.5rem;
+}
+
+footer {
+  background: #d29cb8;
+  width: calc(100% - 20px);
+  position: absolute;
+  bottom: 0vh;
+  text-align: center;
+  font-size: 1.5rem;
+  height: 2.5rem;
+}
+
+@media screen and (min-width: 600px) {
+  container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media screen and (min-width: 1100px) {
+  container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media screen and (min-width: 1750px) {
+  container {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+@media print {
+  container {
+    grid-template-columns: 1fr;
+  }
+}
